@@ -1,0 +1,36 @@
+<svg width="256" height="128" viewBox="0 0 256 128" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Stylized whale icon</title>
+  <desc id="desc">A curved whale body with a fin and a water spout.</desc>
+  <defs>
+    <linearGradient id="whaleBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#174d75" />
+      <stop offset="62%" stop-color="#0f3959" />
+      <stop offset="100%" stop-color="#0a2b44" />
+    </linearGradient>
+    <linearGradient id="whaleBelly" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#dfe9f2" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#c1d4e2" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+
+  <path
+    d="M30 83C46 66 77 53 113 52C154 52 184 65 200 72C205 67 213 62 225 61C218 67 215 74 214 82C219 83 226 87 231 93C216 90 208 91 203 94C184 101 159 106 126 106C81 106 49 98 30 83Z"
+    fill="url(#whaleBody)"
+  />
+
+  <path
+    d="M86 90C107 94 136 93 161 87C146 101 122 108 96 104C88 101 83 96 86 90Z"
+    fill="url(#whaleBelly)"
+  />
+
+  <path
+    d="M142 68C151 62 164 60 172 63C164 68 159 74 158 81C151 77 146 72 142 68Z"
+    fill="#103954"
+    opacity="0.9"
+  />
+
+  <circle cx="91" cy="73" r="2.7" fill="#f4f9ff" />
+
+  <path d="M72 46C70 35 75 28 84 22" stroke="#8ed7ff" stroke-width="5" stroke-linecap="round" fill="none" />
+  <path d="M82 45C83 35 89 28 98 24" stroke="#8ed7ff" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.85" />
+</svg>
